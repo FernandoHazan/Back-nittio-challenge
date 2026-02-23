@@ -9,7 +9,6 @@ router.get("/test", (req, res) => {
   res.json({ message: "Rota funcionando 🚀" });
 });
 
-
 router.post("/:eventId/interaction", createInteraction);
 
 router.get("/", getAllEvents);
