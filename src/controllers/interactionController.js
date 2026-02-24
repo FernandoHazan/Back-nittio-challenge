@@ -28,10 +28,10 @@ export const createInteraction = async (req, res) => {
 
         // 4️⃣ Ambos pertencem ao mesmo evento?
         if (
-            sender.event.toString() !== eventId ||
-            receiver.event.toString() !== eventId
+            !sender.event.includes(eventId) ||
+            !receiver.event.includes(eventId)
         ) {
-            return res.status(400).json({ message: "Usuários não pertencem a este evento" });
+         return res.status(400).json({ message: "Usuários não pertencem a este evento" });
         }
 
         // 5️⃣ Já existe flechada?

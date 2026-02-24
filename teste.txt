@@ -1,0 +1,113 @@
+const users = await User.insertMany([
+    {
+        name: "Jonnão",
+        description: "Gosto de café e viagens.",
+        age: 28,
+        photo: "https://randomuser.me/api/portraits/men/1.jpg",
+        event: event._id,
+      },
+      {
+        name: "Maria",
+        description: "Apaixonada por música.",
+        age: 25,
+        photo: "https://randomuser.me/api/portraits/women/2.jpg",
+        event: event._id,
+      },
+      {
+        name: "Pedro",
+        description: "Programador e gamer.",
+        age: 30,
+        photo: "https://randomuser.me/api/portraits/men/3.jpg",
+        event: event._id,
+      },
+      {
+        name: "Ana",
+        description: "Adoro esportes e natureza.",
+        age: 27,
+        photo: "https://randomuser.me/api/portraits/women/4.jpg",
+        event: event._id,
+      },
+      {
+        name: "Lucas",
+        description: "Fã de tecnologia e startups.",
+        age: 22,
+        photo: "https://randomuser.me/api/portraits/men/5.jpg",
+        event: event._id,
+      },
+]);
+
+const users1 = await User.insertMany([
+        {
+        name: "Jonnão",
+        description: "Gosto de café e viagens.",
+        age: 28,
+        photo: "https://randomuser.me/api/portraits/men/1.jpg",
+        event: event1._id,
+      },
+      {
+        name: "Carla",
+        description: "Amo fotografia e cinema.",
+        age: 29,
+        photo: "https://randomuser.me/api/portraits/women/6.jpg",
+        event: event1._id,
+      },
+      {
+        name: "Rafael",
+        description: "Pratico corrida e trilhas.",
+        age: 31,
+        photo: "https://randomuser.me/api/portraits/men/7.jpg",
+        event: event1._id,
+      },
+      {
+        name: "Juliana",
+        description: "Leitora ávida e escritora.",
+        age: 26,
+        photo: "https://randomuser.me/api/portraits/women/8.jpg",
+        event: event1._id,
+      },
+      {
+        name: "Bruno",
+        description: "Curto jogos de tabuleiro.",
+        age: 24,
+        photo: "https://randomuser.me/api/portraits/men/9.jpg",
+        event: event1._id,
+      },
+]);
+
+const users2 = await User.insertMany([
+        {
+        name: "Jonnão",
+        description: "Gosto de café e viagens.",
+        age: 28,
+        photo: "https://randomuser.me/api/portraits/men/1.jpg",
+        event: event2._id,
+      },
+      {
+        name: "Fernanda",
+        description: "Yoga e meditação diariamente.",
+        age: 32,
+        photo: "https://randomuser.me/api/portraits/women/10.jpg",
+        event: event2._id,
+      },
+      {
+        name: "Gustavo",
+        description: "Entusiasta de carros.",
+        age: 27,
+        photo: "https://randomuser.me/api/portraits/men/11.jpg",
+        event: event2._id,
+      },
+      {
+        name: "Patrícia",
+        description: "Cozinheira nas horas vagas.",
+        age: 33,
+        photo: "https://randomuser.me/api/portraits/women/12.jpg",
+        event: event2._id,
+      },
+      {
+        name: "Diego",
+        description: "Surfista de fim de semana.",
+        age: 23,
+        photo: "https://randomuser.me/api/portraits/men/13.jpg",
+        event: event2._id,
+      },
+      ]);

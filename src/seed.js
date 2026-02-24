@@ -20,26 +20,35 @@ const seed = async () => {
     console.log("Criando evento...");
 
     const event = await Event.create({
-      name: "Evento do Amor",
-      description: "Evento para troca de flechadas 💘",
+      name: "Festa de Verão",
+      description: "Uma festa animada para curtir o verão com amigos e boa música.",
     });
+    const event1 = await Event.create({
+      name: "Workshop de Programação",
+      description: "Aprenda novas tecnologias e conecte-se com outros desenvolvedores.",
+    });
+    const event2 = await Event.create({
+      name: "Encontro de Startups",
+      description: "Networking com empreendedores e oportunidades de negócios.",
+    });
+    
 
     console.log("Criando usuários...");
 
     const users = await User.insertMany([
-      {
+    {
         name: "Jonnão",
         description: "Gosto de café e viagens.",
         age: 28,
         photo: "https://randomuser.me/api/portraits/men/1.jpg",
-        event: event._id,
+        event: [event._id, event1._id, event2._id],
       },
       {
         name: "Maria",
         description: "Apaixonada por música.",
         age: 25,
         photo: "https://randomuser.me/api/portraits/women/2.jpg",
-        event: event._id,
+        event: [event._id, event2._id],
       },
       {
         name: "Pedro",
@@ -62,77 +71,69 @@ const seed = async () => {
         photo: "https://randomuser.me/api/portraits/men/5.jpg",
         event: event._id,
       },
+]);
+
+const users1 = await User.insertMany([
       {
         name: "Carla",
         description: "Amo fotografia e cinema.",
         age: 29,
         photo: "https://randomuser.me/api/portraits/women/6.jpg",
-        event: event._id,
+        event: [event1._id, event._id],
       },
       {
         name: "Rafael",
         description: "Pratico corrida e trilhas.",
         age: 31,
         photo: "https://randomuser.me/api/portraits/men/7.jpg",
-        event: event._id,
+        event: event1._id,
       },
       {
         name: "Juliana",
         description: "Leitora ávida e escritora.",
         age: 26,
         photo: "https://randomuser.me/api/portraits/women/8.jpg",
-        event: event._id,
+        event: event1._id,
       },
       {
         name: "Bruno",
         description: "Curto jogos de tabuleiro.",
         age: 24,
         photo: "https://randomuser.me/api/portraits/men/9.jpg",
-        event: event._id,
+        event: event1._id,
       },
+]);
+
+const users2 = await User.insertMany([
       {
         name: "Fernanda",
         description: "Yoga e meditação diariamente.",
         age: 32,
         photo: "https://randomuser.me/api/portraits/women/10.jpg",
-        event: event._id,
+        event: [event2._id, event1._id],
       },
       {
         name: "Gustavo",
         description: "Entusiasta de carros.",
         age: 27,
         photo: "https://randomuser.me/api/portraits/men/11.jpg",
-        event: event._id,
+        event: event2._id,
       },
       {
         name: "Patrícia",
         description: "Cozinheira nas horas vagas.",
         age: 33,
         photo: "https://randomuser.me/api/portraits/women/12.jpg",
-        event: event._id,
+        event: event2._id,
       },
       {
         name: "Diego",
         description: "Surfista de fim de semana.",
         age: 23,
         photo: "https://randomuser.me/api/portraits/men/13.jpg",
-        event: event._id,
+        event: event2._id,
       },
-      {
-        name: "Aline",
-        description: "Designer e ilustradora.",
-        age: 28,
-        photo: "https://randomuser.me/api/portraits/women/14.jpg",
-        event: event._id,
-      },
-      {
-        name: "Thiago",
-        description: "Amante de filmes de ação.",
-        age: 35,
-        photo: "https://randomuser.me/api/portraits/men/15.jpg",
-        event: event._id,
-      },
-    ]);
+      ]);
 
 
     console.log("Criando interações iniciais...");

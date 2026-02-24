@@ -24,11 +24,11 @@ const userSchema = new mongoose.Schema(
       default: "",
     },
 
-    event: {
+    event: [{
       type: mongoose.Schema.Types.ObjectId,
       ref: "Event",
-      required: true,
-    },
+
+    }],
   },
   {
     timestamps: true,
